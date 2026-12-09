@@ -1,1 +1,20 @@
 /* Add CSS Styling */
+.odd-number {
+  background-color: #f3667e;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#second-number {
+  color: #0000ff;
+  font-size: 32px;
+}
+
+.odd-number.third-number {
+  font-size: 24px;
+}
+
+#fourth-number {
+  background-color: #a3f1a3;
+  font-size: 24px;
+  font-weight: bold;
+}
